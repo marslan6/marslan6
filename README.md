@@ -10,24 +10,30 @@ I am an **Embedded Software & FPGA Engineer** based in Munich, Germany.
 
 ## 💼 Expertise
 
-### FPGA Design & Verification
-
-- RTL design in VHDL, Verilog and SystemVerilog
-- RISC-V / MIPS processor implementations
-- Functional verification with UVM and cocotb
-- Synthesis, simulation and static timing analysis
-- Place & route, timing closure and resource optimization
-
 ### Embedded Systems & Software
-
-- Modern C++ (C++11–23) for embedded and application development, including modernization of legacy C++98/03 codebases
-- Arm Cortex-M/A firmware — bare-metal and RTOS
-- VxWorks, FreeRTOS, Zephyr and Embedded Linux
-- Peripheral and device drivers: UART, SPI, I²C, CAN, DMA, timers, ADC
-- Interrupt handling, scheduling and real-time constraint analysis
-- Bootloaders, memory maps, linker scripts and firmware update flows
+- Modern C++ (C++11–23), C and Assembly
+- Bare-metal and RTOS firmware on Arm Cortex-M/A
+- VxWorks 7, FreeRTOS, Zephyr and Embedded Linux
+- Interrupts, scheduling policies and real-time software development
+- Multicore and multithreaded programming
+- Drivers for UART, SPI, I²C, CAN, DMA, timers and ADC
+- Inter-process communication and synchronization
 - On-target debugging with JTAG/SWD and GDB
-- Build and debug tooling: CMake, GNU Make, GCC, Clang
+- Bootloaders and firmware update flows
+- Build tooling: CMake, GNU Make, GCC, Clang, Git
+
+### FPGA Design & Verification
+- RTL design in VHDL, Verilog and SystemVerilog
+- Synthesis, place & route and static timing analysis
+- Timing closure, area, power and resource optimization
+- Simulation and verification with cocotb, Xcelium, ModelSim and XSim
+- RISC-V architecture and ISA compliance testing
+- FSM and datapath design
+- AMBA bus protocols (AHB, APB, AXI)
+- Tools: Vivado, Quartus Prime, Xilinx ISE, Synopsys Design Compiler
+- Flow automation with Tcl, Python, Shell and GNU Make
+
+
 
 ---
 
